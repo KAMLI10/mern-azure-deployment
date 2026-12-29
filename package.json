@@ -1,0 +1,31 @@
+{
+  "name": "mern-azure-deployment",
+  "version": "1.0.0",
+  "description": "Todo app (MongoDB, Express, React, Node.js) ready for Azure App Service",
+  "main": "index.js",
+  "scripts": {
+    "start": "node .",
+    "dev": "nodemon . --ignore client --ignore public",
+    "build": "npm --prefix client install --include=dev && npm --prefix client run build",
+    "postbuild": "node scripts/clean-ci.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "helmet": "^8.1.0",
+    "http-status-codes": "^2.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.1.5",
+    "morgan": "^1.10.1",
+    "nodemon": "^3.1.11"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
